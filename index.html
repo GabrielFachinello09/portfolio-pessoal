@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gabriel Fachinello | Portfólio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Ícones das tecnologias -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- Ícones gerais -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+
+    <nav class="nav">
+        <div class="nav__inner">
+
+            <a class="nav__logo" href="#topo">
+                &lt;Gabriel Fachinello /&gt;
+            </a>
+
+            <ul class="nav__links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#interesses">Interesses</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button class="btn btn--print" onclick="window.print()">
+                <i class="bi bi-printer"></i>
+                Imprimir Currículo (PDF)
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- APRESENTAÇÃO INICIAL -->
+
+    <header class="hero" id="topo">
+
+        <div class="hero__container">
+
+            <div class="hero__content">
+
+                <p class="status">
+                    <span class="status__dot"></span>
+                    Disponível para oportunidades
+                </p>
+
+                <h1 class="hero__title">
+                    Desenvolvedor de Software &amp; Estudante de Sistemas
+                </h1>
+
+                <p class="hero__lead">
+                    Estudante de Desenvolvimento de Sistemas, com interesse
+                    em desenvolvimento web, bancos de dados e análise de dados.
+                </p>
+
+                <div class="hero__actions">
+
+                    <a class="btn btn--primary" href="#projetos">
+                        Ver Projetos
+                    </a>
+
+                    <a class="btn btn--ghost"
+                       href="https://github.com/GabrielFachinello09"
+                       target="_blank" rel="noopener">
+
+                        <i class="bi bi-github"></i>
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- TERMINAL DECORATIVO -->
+
+            <div class="hero__visual" aria-hidden="true">
+
+                <div class="terminal">
+
+                    <div class="terminal__bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <em>perfil.js</em>
+                    </div>
+
+<pre class="terminal__body"><code><span class="tk-com">// perfil.js</span>
+<span class="tk-key">const</span> dev = {
+    nome: <span class="tk-str">"Gabriel Fachinello"</span>,
+    curso: <span class="tk-str">"Desenvolvimento de Sistemas"</span>,
+    foco: [<span class="tk-str">"Full-stack"</span>, <span class="tk-str">"Back-end"</span>, <span class="tk-str">"Dados"</span>],
+    status: <span class="tk-str">"disponível"</span>
+};
+
+dev.<span class="tk-fn">construir</span>();<span class="cursor"></span></code></pre>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- SOBRE MIM -->
+
+        <section class="section" id="sobre">
+
+            <h2 class="section__title">Sobre Mim</h2>
+
+            <div class="sobre__texto">
+
+                <div class="sobre__bloco">
+
+                    <h3>Trajetória</h3>
+
+                    <p>
+                        Sou estudante de Desenvolvimento de Sistemas e,
+                        ao longo do curso, peguei gosto por desenvolver o código e ver ele ganhar forma na tela.
+                        Comecei pela lógica de programação e fui me
+                        aprofundando em desenvolvimento web, linguagens
+                        de programação e bancos de dados.
+                    </p>
+
+                </div>
+
+                <div class="sobre__bloco">
+
+                    <h3>Outros Interesses</h3>
+
+                    <p>
+                        Sempre gostei muito de tecnologia desde criança, além de resolver problemas.
+                        E gostei muito de elaborar códigos, e pensar criticamente sobre um programa, porém eu também tenho muito interesse na área aeronáutica, pois também tenho muito interesse em aprender mais sobre como funciona a estrutura complexa dos aviões e talvez virar um piloto um dia.
+                    </p>
+
+
+                </div>
+
+            </div>
+
+            <!-- PLANETA DECORATIVO -->
+
+            <div class="planet-scene" aria-hidden="true">
+
+                <div class="planet-system">
+
+                    <div class="planet-ring planet-ring--back"></div>
+
+                    <div class="planet"></div>
+
+                    <div class="planet-ring planet-ring--front"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+
+        <section class="section" id="projetos">
+
+            <div class="projetos__header">
+
+                <span class="eyebrow">PORTFÓLIO</span>
+
+                <h2 class="section__title">Projetos selecionados</h2>
+
+                <p>Transformando ideias em experiências digitais.</p>
+
+            </div>
+
+            <div class="project-carousel">
+
+                <div class="projetos__grid" id="projectTrack"
+                     tabindex="0" aria-label="Carrossel de projetos">
+
+                    <!-- PROJETO 1 -->
+
+                    <article class="card">
+
+                        <div class="card__media">
+
+                            <span class="project-number">01 / 03</span>
+
+                            <img src="images/nortrek.png" alt="Projeto Nortrek">
+
+                        </div>
+
+                        <div class="card__body">
+
+                            <div class="project-info">
+
+                                <span class="project-category">
+                                    DESENVOLVIMENTO WEB
+                                </span>
+
+                                <h3>Nortrek</h3>
+
+                                <p>
+                                    O Nortrek é uma aplicação web em PHP para
+                                    gerenciar o catálogo e o estoque de uma loja
+                                    de equipamentos de camping e trilhas.
+                                    Centraliza a vitrine de produtos para o cliente
+                                    e oferece ao administrador (gerente) um CRUD
+                                    de produtos, com perfis de acesso admin e
+                                    cliente. O sistema também possui carrinho
+                                    de compras para clientes.
+                                </p>
+
+                                <ul class="tags">
+                                    <li>HTML5</li>
+                                    <li>CSS3</li>
+                                    <li>PHP</li>
+                                    <li>Postgres</li>
+                                </ul>
+
+                            </div>
+
+                            <a class="card__link" href="https://github.com/GabrielFachinello09/nortrek">
+                                Ver projeto
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO 2 -->
+
+                    <article class="card">
+
+                        <div class="card__media">
+
+                            <span class="project-number">02 / 03</span>
+
+                            <img src="images/consultoria.jpg"
+                                 alt="Consultoria em python">
+
+                        </div>
+
+                        <div class="card__body">
+
+                            <div class="project-info">
+
+                                <span class="project-category">
+                                    INTERFACE E VISUALIZAÇÃO
+                                </span>
+
+                                <h3>Consultoria de Empresa</h3>
+
+                                <p>
+                                    Análise exploratória de dados desenvolvida
+                                    em Python (utilizando Pandas e Seaborn)
+                                    com foco em consultoria empresarial.
+                                </p>
+
+                                <ul class="tags">
+                                    <li>Pandas</li>
+                                    <li>Seaborn</li>
+                                    <li>Python</li>
+                                </ul>
+
+                            </div>
+
+                            <a class="card__link" href="https://github.com/GabrielFachinello09/analise-dados/">
+                                Ver projeto
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJETO 3 -->
+
+                    <article class="card card--destaque">
+
+                        <div class="card__media">
+
+                            <span class="project-number">03 / 03</span>
+
+                            <span class="project-featured">Em destaque</span>
+
+                            <img src="images/mongo.jpg"
+                                 alt="MongoDB- API">
+
+                        </div>
+
+                        <div class="card__body">
+
+                            <div class="project-info">
+
+                                <span class="project-category">
+                                    PRODUTIVIDADE E DESIGN
+                                </span>
+
+                                <h3>API no MongoDB</h3>
+
+                                <p>
+                                    Esta API faz o CRUD (criar, listar, buscar,
+                                    atualizar e apagar) de produtos de uma loja.
+                                    Os dados ficam no MongoDB, no banco loja,
+                                    dentro da coleção produtos. O código está
+                                    no arquivo index.js.
+                                </p>
+
+                                <ul class="tags">
+                                    <li>JavaScript</li>
+                                    <li>MongoDB</li>
+                                </ul>
+
+                            </div>
+
+                            <a class="card__link" href="https://github.com/GabrielFachinello09/api_mongodb">
+                                Ver projeto
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- NAVEGAÇÃO DO CARROSSEL -->
+
+                <div class="carousel-controls">
+
+                    <button class="carousel-arrow" id="prevProject"
+                            type="button" aria-label="Projeto anterior">
+
+                        <i class="bi bi-chevron-left"></i>
+
+                    </button>
+
+                    <div class="carousel-dots" id="projectDots">
+
+                        <button class="carousel-dot active"
+                                type="button" aria-label="Projeto 1"></button>
+
+                        <button class="carousel-dot"
+                                type="button" aria-label="Projeto 2"></button>
+
+                        <button class="carousel-dot"
+                                type="button" aria-label="Projeto 3"></button>
+
+                    </div>
+
+                    <button class="carousel-arrow" id="nextProject"
+                            type="button" aria-label="Próximo projeto">
+
+                        <i class="bi bi-chevron-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES TÉCNICAS -->
+
+        <section class="section" id="habilidades">
+
+            <h2 class="section__title">Tecnologias</h2>
+
+            <ul class="lista-habilidades">
+
+                <li class="skill" style="--brand: #E34F26">
+                    <i class="devicon-html5-plain skill__icon"></i>
+                    <span class="skill__name">HTML5</span>
+                    <span class="skill__sub">Semântico</span>
+                </li>
+
+                <li class="skill" style="--brand: #2965F1">
+                    <i class="devicon-css3-plain skill__icon"></i>
+                    <span class="skill__name">CSS3</span>
+                    <span class="skill__sub">Grid e Flexbox</span>
+                </li>
+
+                <li class="skill" style="--brand: #F7DF1E">
+                    <i class="devicon-javascript-plain skill__icon"></i>
+                    <span class="skill__name">JavaScript</span>
+                    <span class="skill__sub">Básico</span>
+                </li>
+
+                <li class="skill" style="--brand: #777BB4">
+                    <i class="devicon-php-plain skill__icon"></i>
+                    <span class="skill__name">PHP</span>
+                    <span class="skill__sub">Back-end</span>
+                </li>
+
+                <li class="skill" style="--brand: #3776AB">
+                    <i class="devicon-python-plain skill__icon"></i>
+                    <span class="skill__name">Python</span>
+                    <span class="skill__sub">Programação</span>
+                </li>
+
+                <li class="skill" style="--brand: #336791">
+                    <i class="devicon-postgresql-plain skill__icon"></i>
+                    <span class="skill__name">PostgreSQL</span>
+                    <span class="skill__sub">Banco de dados</span>
+                </li>
+
+                <li class="skill" style="--brand: #47A248">
+                    <i class="devicon-mongodb-plain skill__icon"></i>
+                    <span class="skill__name">MongoDB</span>
+                    <span class="skill__sub">Banco de dados NoSQL</span>
+                </li>
+
+                <li class="skill" style="--brand: #150458">
+                    <i class="devicon-pandas-plain skill__icon"></i>
+                    <span class="skill__name">Pandas</span>
+                    <span class="skill__sub">Análise de dados</span>
+                </li>
+
+                <li class="skill" style="--brand: #F05032">
+                    <i class="devicon-git-plain skill__icon"></i>
+                    <span class="skill__name">Git</span>
+                    <span class="skill__sub">Versionamento</span>
+                </li>
+
+                <li class="skill" style="--brand: #FFFFFF">
+                    <i class="devicon-github-original skill__icon"></i>
+                    <span class="skill__name">GitHub</span>
+                    <span class="skill__sub">Repositórios</span>
+                </li>
+
+                <li class="skill" style="--brand: #007ACC">
+                    <i class="devicon-vscode-plain skill__icon"></i>
+                    <span class="skill__name">VS Code</span>
+                    <span class="skill__sub">Desenvolvimento</span>
+                </li>
+
+                <li class="skill" style="--brand: #FCC624">
+                    <i class="devicon-linux-plain skill__icon"></i>
+                    <span class="skill__name">Linux</span>
+                    <span class="skill__sub">Sistema operacional</span>
+                </li>
+
+                <li class="skill" style="--brand: #00979D">
+                    <i class="devicon-arduino-plain skill__icon"></i>
+                    <span class="skill__name">Arduino</span>
+                    <span class="skill__sub">Prototipagem</span>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- INTERESSES PESSOAIS -->
+
+        <section class="section" id="interesses">
+
+            <h2 class="section__title">Interesses Pessoais</h2>
+
+            <ul class="lista-interesses">
+
+                <li>
+                    <i class="bi bi-controller icon"></i>
+                    Jogos
+                </li>
+
+                <li>
+                    <i class="bi bi-film icon"></i>
+                    Filmes e séries de ficção científica
+                </li>
+
+                <li>
+                    <i class="bi bi-music-note-beamed icon"></i>
+                    Música
+                </li>
+
+                <li>
+                    <i class="bi bi-cpu icon"></i>
+                    Hardware e setup
+                </li>
+
+                <li>
+                    <i class="bi bi-book icon"></i>
+                    Leitura sobre tecnologia
+                </li>
+
+                <li>
+                    <span class="icon">♞</span>
+                    Xadrez
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- CONTATO -->
+
+        <section class="section" id="contato">
+
+            <div class="contato__painel">
+
+                <h2 class="section__title">Conexões e Contato</h2>
+
+                <p class="section__intro">
+                    Vamos conversar sobre projetos, estágio ou
+                    oportunidades na área de desenvolvimento.
+                </p>
+
+                <div class="contato__links">
+
+                    <a class="btn btn--ghost"
+                       href="https://github.com/GabrielFachinello09"
+                       target="_blank" rel="noopener">
+
+                        <i class="bi bi-github"></i>
+                        GitHub
+
+                    </a>
+
+                    <a class="btn btn--ghost"
+                       href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.fachinello012@gmail.com"
+                       target="_blank" rel="noopener">
+
+                        <i class="bi bi-envelope"></i>
+                        E-mail
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <p>
+            <strong>Gabriel Fachinello</strong>
+            &middot; Estudante de Desenvolvimento de Sistemas
+            &middot; &copy; 2026
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT DO CARROSSEL -->
+
+    <script>
+
+        const track = document.getElementById("projectTrack");
+        const cards = document.querySelectorAll("#projectTrack .card");
+        const dots = document.querySelectorAll(".carousel-dot");
+
+        let atual = 0;
+
+        function mostrarProjeto(numero) {
+
+            if (numero >= cards.length) {
+                numero = 0;
+            }
+
+            if (numero < 0) {
+                numero = cards.length - 1;
+            }
+
+            atual = numero;
+
+            track.scrollTo({
+                left: cards[atual].offsetLeft - cards[0].offsetLeft,
+                behavior: "smooth"
+            });
+
+            atualizarIndicadores();
+        }
+
+        function atualizarIndicadores() {
+
+            dots.forEach(function(dot, index) {
+                dot.classList.toggle("active", index === atual);
+            });
+
+        }
+
+        document.getElementById("nextProject").onclick = function() {
+            mostrarProjeto(atual + 1);
+        };
+
+        document.getElementById("prevProject").onclick = function() {
+            mostrarProjeto(atual - 1);
+        };
+
+        dots.forEach(function(dot, index) {
+
+            dot.onclick = function() {
+                mostrarProjeto(index);
+            };
+
+        });
+
+        // Atualiza o indicador ao deslizar manualmente
+
+        track.addEventListener("scroll", function() {
+
+            let distancia = cards.length > 1
+                ? cards[1].offsetLeft - cards[0].offsetLeft
+                : track.clientWidth;
+
+            atual = Math.round(track.scrollLeft / distancia);
+
+            atualizarIndicadores();
+
+        });
+
+        // Permite navegar utilizando o teclado
+
+        track.addEventListener("keydown", function(event) {
+
+            if (event.key === "ArrowRight") {
+                event.preventDefault();
+                mostrarProjeto(atual + 1);
+            }
+
+            if (event.key === "ArrowLeft") {
+                event.preventDefault();
+                mostrarProjeto(atual - 1);
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
